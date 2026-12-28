@@ -1,0 +1,7 @@
+{
+  "name": "ke-jani", "private": true, "version": "0.1.0",
+  "scripts": { "start": "node dist/server.js", "build": "sh build.sh", "test": "tsx --test tests/logic.test.ts", "typecheck": "tsc -p tsconfig.json" },
+  "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0", "ws": "^8.21.3" },
+  "devDependencies": { "esbuild": "^0.28.2", "typescript": "^6.0.0", "tsx": "^4.20.0", "@types/node": "^22.0.0" },
+  "engines": { "node": ">=18" }
+}
